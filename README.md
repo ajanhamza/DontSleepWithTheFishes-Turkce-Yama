@@ -10,6 +10,8 @@ Oynanışa dokunmaz: süreler, şanslar ve zorluk orijinaldeki gibidir.
 
 > **Dikkat:** v1.0, Steam sürümünün 25 Aralık 2026'daki hâli için hazırlandı. Oyun sonradan güncellendiyse kurma, oyun açılmayabilir.
 
+**Güvenlik:** Zip'te çalıştırılabilir dosya yok, yalnızca oyunun veri dosyaları var. [VirusTotal sonucu](https://www.virustotal.com/gui/file/bdfbe60448e8262c08f5450d022c3339f2aa9827fc40d0df473d2284140a0829)
+
 ## Kurulum
 
 1. Oyunu kapat.
